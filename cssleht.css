@@ -1,0 +1,24 @@
+.wrapper {
+  width: 100%;
+}
+
+.menüü{
+  display: inline-block;
+  width: 33%;
+  box-sizing: border-box;
+  vertical-align: top;
+}
+
+.ruumid{
+  display: inline-block;
+  width: 33%;
+  box-sizing: border-box;
+  vertical-align: top;
+}
+
+.peielaud{
+  display: inline-block;
+  width: 49%;
+  box-sizing: border-box;
+  vertical-align: top;
+}
