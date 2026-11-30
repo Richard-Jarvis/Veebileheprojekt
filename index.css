@@ -20,7 +20,7 @@ body {
   margin: 0;
   background: var(--taust);
   color: var(--tekst);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
   font-size: 1.05rem;
   line-height: 1.65;
 }
