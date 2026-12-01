@@ -17,6 +17,7 @@
 body {
   margin: 0;
   background: var(--taust);
+  background-color: var(--jooned);
   color: var(--tekst);
   font-family: "Trebuchet MS", Verdana, sans-serif;
   font-size: 1.05rem;
@@ -26,6 +27,7 @@ body {
 h1, h2, h3 {
   font-family: "Trebuchet MS", Verdana, sans-serif;
   line-height: 1.2;
+  text-align: center;
 }
 
 a { 
@@ -220,4 +222,100 @@ form button {
 
 form button:hover { 
     background: #3b4f3f; 
+}
+
+.wrapper {
+  width: 100%;
+  background-color: var(--jooned);
+  text-align: center;
+}
+
+
+.menüü{
+  display: inline-block;
+  width: 33%;
+  box-sizing: border-box;
+  vertical-align: top;
+  background-color: var(--valge);
+  border-radius: 6px;
+  border: 1px solid var(--tumm);
+  height: 210px;
+  margin-bottom: 5px;
+}
+
+.ruumid{
+  display: inline-block;
+  width: 33%;
+  box-sizing: border-box;
+  vertical-align: top;
+  text-align: center;
+  background-color: var(--valge);
+  border-radius: 6px;
+  border: 1px solid var(--tumm);
+  margin-bottom: 5px;
+}
+
+.peielaud{
+  background-color: var(--valge);
+  border-radius: 6px;
+  border: 1px solid var(--tumm);
+  width: 500px;
+  height: 210px;
+  margin-bottom: 5px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.peielaud + .peielaud {
+  margin-left: 20px;
+}
+
+.tooted .wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 10px 1rem;
+}
+
+.tooted .wrapper > h2,
+.tooted .wrapper > p {
+  width: 100%;
+  margin: 0;
+  padding: 1.2rem 1.25rem 0.8rem;
+}
+
+.tooted .wrapper > p {
+  padding-top: 0;
+  color: var(--tumm);
+}
+
+.tooted .wrapper .menüü {
+  width: calc((100% - 20px) / 3);
+  height: auto;
+  margin-bottom: 0;
+  padding-bottom: 1rem;
+}
+
+.tooted .wrapper ul {
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
+  color: var(--tumm);
+}
+
+@media (max-width: 800px) {
+  .tooted .wrapper .menüü { width: calc((100% - 10px) / 2); }
+}
+
+@media (max-width: 500px) {
+  .tooted .wrapper .menüü { width: 100%; }
+}
+
+
+.menüü ul,
+.peielaud ul {
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
 }
